@@ -37,6 +37,33 @@
       ]
     },
     {
+      "id": "ed86438d7173",
+      "date": "20261130",
+      "front": "你這次用中文，以下是自然的英文說法：",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> **\"Save the strategy as a Markdown file first. I have some feedback on the DM drafts: even if we know someone organizes through LINE, it's hard to tell whether they use a LINE group or a LINE OpenChat community, so that needs to be taken into account. Also, please avoid typos and wrong word choices in your drafts. For example, 「不合用」 should be 「不好用」.\"**\n\n- 「給一點意見」是 **have some feedback on…**。feedback 是不可數名詞，不能說 a feedback 或 feedbacks。\n- 「很難知道」可以說 **it's hard to tell whether…**。**tell** 在這裡是「分辨、判斷」，很道地。\n- 「要考量進去」是 **needs to be taken into account**，或 **factor that in**（比較口語）。\n- 「錯別字」：**typo** 指打錯字，**wrong word choice** 指用錯詞。你舉的例子比較接近後者。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "e84b3dc53383",
+      "date": "20261130",
+      "front": "\"I've set up a Threads account. Could you manage it for me?\"",
+      "body": "你這次用中文發問，以下是自然的英文說法：\n\n> **\"I've set up a Threads account. Could you manage it for me?\"**\n\n- 「建立帳號」可以說 **set up an account** 或 **create an account**。set up 比較口語，也帶有「設定好、可以用了」的意思。\n- 「代操」可以用 **manage it for me** 或 **run it for me**。run an account 很常用來指經營社群帳號，例如 *\"She runs our Instagram account.\"*\n- 如果想強調「幫我發文」，可以說 **\"Could you post on my behalf?\"**。**on my behalf** 是「代表我、以我的名義」，語氣比較正式。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "e7a0cfdd7167",
+      "date": "20261130",
+      "front": "\"Okay, follow these 5 accounts too.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> **\"Okay, follow these 5 accounts too.\"**\n\n- 「也」放在句尾，用 **too** 或 **as well**。\n- 想更口語，可以說 **\"Go ahead and follow those 5 as well.\"**\n- 「追蹤起來」不需要翻出「起來」，英文直接用 **follow** 就好。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
       "id": "e6275fda2e7e",
       "date": "20261130",
       "front": "\"That's weird. I didn't see you operating the browser on my computer. Were you controlling a different computer?\"",
@@ -68,6 +95,24 @@
       "date": "20261130",
       "front": "\"Now I'm getting `password authentication failed for user \"",
       "body": "你這次直接貼了錯誤訊息。如果要用英文回報這個狀況，可以這樣說：\n\n> \"Now I'm getting `password authentication failed for user \"worklog\"`, even though I copied the password from `.env`.\"\n\n- **Now I'm getting ...**：回報新出現的錯誤時很常用，*getting an error* 比 *have an error* 更口語。\n- **even though ...**：「即使…還是」，用來點出「照理說應該成功卻失敗」，讓對方立刻知道你已經排除了哪個可能。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "d665c9704979",
+      "date": "20261130",
+      "front": "這次你用中文，以下是自然的英文說法：",
+      "body": "這次你用中文，以下是自然的英文說法：\n\n> **\"1. Limited-time free access is on right now. 2. All the features are live. If we only ask whether they sign up through a LINE group or a LINE OpenChat community, won't they just ignore us? I think we still need a short introduction.\"**\n\n- 「功能都已上線」用 **are live**，比 have been launched 更口語，產品團隊很常用。\n- 「對方根本不鳥你」最自然的說法是 **ignore us**。更口語的有 **leave us on read**（已讀不回）和 **ghost us**（完全不回）。\n- 「稍微介紹一下」是 **a short introduction**，或 **a quick intro**。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "cc10f44c013f",
+      "date": "20261130",
+      "front": "\"Let's go with option 2 and draft the DM for @chjt_2020 first. Also, @shinnystory replied! Take a look at Image #2.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> **\"Let's go with option 2 and draft the DM for @chjt_2020 first. Also, @shinnystory replied! Take a look at Image #2.\"**\n\n- **go with option 2** 是「選 2」，在選擇方案時很常用。\n- 「有回覆囉」可以說 **…replied!** 或 **…got back to us!** **get back to someone** 是「回覆某人」，很口語。\n- 「請看」不用說 please see，口語用 **take a look at…** 或 **check out…** 比較自然。",
       "tags": [
         "note"
       ]
@@ -118,6 +163,15 @@
       ]
     },
     {
+      "id": "b8fdb83627e5",
+      "date": "20261130",
+      "front": "\"First, find 10 badminton accounts for me to follow.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> **\"First, find 10 badminton accounts for me to follow.\"**\n\n- 「先幫我…」可以用 **First,** 開頭，或說 **Start by finding…**，都很自然。\n- 也可以說 **\"Go ahead and follow 10 badminton accounts for me.\"**，語氣更直接。\n- 補充：「追蹤」是 **follow**，「取消追蹤」是 **unfollow**，「追蹤者／粉絲」是 **followers**，「追蹤中」是 **following**。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
       "id": "b81d783c9ac3",
       "date": "20261130",
       "front": "\"It's still giving me the same 504 error.\"",
@@ -149,6 +203,33 @@
       "date": "20261130",
       "front": "你這次用中文，以下是自然的英文說法：",
       "body": "你這次用中文，以下是自然的英文說法：\n\n> \"Looks like all the emails have been filled in, since I don't see the 'N users haven't set an email' notice. How do I set up a DBeaver connection to the production DB? I can't find the connection details.\"\n\n- **Looks like ...**：口語的「看起來…」，句首省略 *It*，非常自然。\n- **connection details**：「連線資訊」，比 *connection information* 更常用。\n- **set up a connection to ...**：「設定連到…的連線」，*set up* 是設定、建立的意思。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "8dbf9f4c34e9",
+      "date": "20261130",
+      "front": "\"Let's just reply to @shinnystory for now.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> **\"Let's just reply to @shinnystory for now.\"**\n\n- **for now** 是「先、暫時」，表示其他事之後再處理。\n- **just** 在這裡是「只要、就好」，語氣比較輕鬆。\n- 也可以說：**\"Just reply to @shinnystory for the time being.\"** **for the time being** 也是「暫時」，比 for now 正式一點。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "8be7b00bf65c",
+      "date": "20261130",
+      "front": "你這次用中文，以下是自然的英文說法：",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> **\"I need you to put together a marketing strategy for a new account. Group Around has been fully built for a while now, but we still don't have any users. I'd like to reach at least 5 users by 12/31 — by users, I mean group organizers.\"**\n\n- 「擬定策略」用 **put together a strategy** 或 **come up with a strategy**，比 make a strategy 自然。\n- 「突破 5 位」是 **reach at least 5** 或 **hit 5 users**。\n- 「這邊說的用戶是…」可以用 **by users, I mean...**，在英文裡很常用來界定名詞的意思。\n- 「團主」可以說 **group organizer**；運動團體也常說 **host** 或 **captain**。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "8b6f24cf70d2",
+      "date": "20261130",
+      "front": "\"Sounds good, go ahead and post them.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> **\"Sounds good, go ahead and post them.\"**\n\n- 「好啊」在英文裡常用 **Sounds good** 或 **Sure**，表示同意對方的提議。\n- 「發出」用在社群留言時，常說 **post them** 或 **publish them**。\n- 更口語、簡短的說法：**\"Yep, send them out.\"**",
       "tags": [
         "note"
       ]
@@ -199,6 +280,15 @@
       ]
     },
     {
+      "id": "73ecd6cce442",
+      "date": "20261130",
+      "front": "你這次用中文，以下是自然的英文說法：",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> **\"Keep running our Threads account. Browse through 5 posts about things like 'developer follow-for-follow' and 'indie development', and leave comments introducing Group Around.\"**\n\n- 「海巡」是台灣 Threads 的流行用語，指到處逛別人的串文、互動。英文可以說 **browse through posts** 或 **scroll through posts**。\n- 「互追」是 **follow for follow**，常縮寫成 **f4f**。\n- 「獨立開發」是 **indie development**，「獨立開發者」是 **indie developer** 或 **indie hacker**。\n- 「到下面留言」是 **leave a comment** 或 **comment under the post**。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
       "id": "6f21852b99d8",
       "date": "20261130",
       "front": "\"Jenkins isn't hosted on the test server.\"",
@@ -208,10 +298,28 @@
       ]
     },
     {
+      "id": "654492528e5a",
+      "date": "20261130",
+      "front": "\"Could you give me a progress update on the project?\"",
+      "body": "你這次用中文下指令，英文可以這樣說：\n\n> **\"Could you give me a progress update on the project?\"**\n\n- **progress update**：工作上很常用，意思是「進度報告」，比 \"report the progress\" 自然。\n- 想講得口語一點可以說 **\"Where are we at with development?\"**，這是同事之間常聽到的問法。\n- 如果是寫給主管的正式信件，可以用 **\"Please provide a status report on current development.\"**",
+      "tags": [
+        "note"
+      ]
+    },
+    {
       "id": "5e0037c75ea3",
       "date": "20261130",
       "front": "\"Looks like the server ran out of disk space. Could it be caused by something we changed?\"",
       "body": "你這句「發現主機空間爆了，是我們改了甚麼沒改好造成的嗎？」，英文可以這樣說：\n\n> \"Looks like the server ran out of disk space. Could it be caused by something we changed?\"\n\n- **ran out of disk space**：「磁碟空間用完了」，*run out of* 是「耗盡」的標準說法。中文的「爆了」也可以口語地說 *the disk is full*。\n- **Could it be caused by ~?**：「會不會是～造成的？」，用 *could* 帶有推測的語氣，比 *Is it caused by* 委婉。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "58ff1e4e54de",
+      "date": "20261130",
+      "front": "\"Please run the git flow for these changes.\"",
+      "body": "你這次只輸入了 `/git-flow` 指令，沒有寫句子。補充一個相關的用法：\n\n> **\"Please run the git flow for these changes.\"**\n\n- **run** 用來表示「執行某個流程或指令」，例如 run the tests、run the script。\n- 想說「把這些改動送上去」也可以用 **ship these changes**，是工程師很常用的口語說法。",
       "tags": [
         "note"
       ]
@@ -257,6 +365,24 @@
       "date": "20261130",
       "front": "\"I've pasted it in. Go ahead with /commit-push-merge.\"",
       "body": "你這句「貼好了，可以 /commit-push-merge」，英文可以這樣說：\n\n> \"I've pasted it in. Go ahead with /commit-push-merge.\"\n\n- **pasted it in**：加上 *in* 表示「貼進（某個欄位或設定）裡」，比單說 *pasted it* 更完整。\n- **Go ahead with ~**：「就去做～吧」，用來授權對方執行下一步，簡潔又自然。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "4c2edaa74d08",
+      "date": "20261130",
+      "front": "\"I've switched over to this screen. Give it another try.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> **\"I've switched over to this screen. Give it another try.\"**\n\n- **switch over to** 是「切換到」，用來描述從一個畫面或工具換到另一個。\n- **give it another try** 是「再試一次」，比 try again 更口語、帶點鼓勵的語氣。也可以說 **give it another shot**。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "49c565be794e",
+      "date": "20261130",
+      "front": "\"No, I don't.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> **\"Let's go with your definition of a user: an organizer who has added Group Around to their LINE group and used it to run at least one activity with sign-ups. As for your two questions: 1. No. 2. Use the @grouparound brand account.\"**\n\n- **Let's go with...** 是「就照…決定吧」，用來接受對方提出的選項，非常常用。\n- **As for your two questions** 是「至於你問的兩件事」，用來把話題拉回對方的問題。\n- 回答「沒有」時，比起單一個 \"None\"，**\"No, I don't.\"** 或 **\"Not really.\"** 在對話中更自然。",
       "tags": [
         "note"
       ]
@@ -334,10 +460,28 @@
       ]
     },
     {
+      "id": "1b507abf2ca1",
+      "date": "20261130",
+      "front": "\"Delete both.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> **\"Delete both.\"**\n\n- 很簡潔，英文也常這樣回答。想說得完整一點，可以說 **\"Go ahead and delete both of them.\"**\n- 如果想確認對方知道是哪兩個，可以說 **\"Delete both the branch and the local copy.\"** 用 **both A and B** 把兩個對象講清楚，避免誤會。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
       "id": "18af02b7ee54",
       "date": "20261130",
       "front": "\"Once I've borrowed the CI deploy key, how do I use it to connect?\"",
       "body": "你這次用中文，以下是自然的英文說法：\n\n> \"Once I've borrowed the CI deploy key, how do I use it to connect?\"\n\n- **Once ...**：「一旦…之後」，比 *After* 更強調「做完這步就接著做下一步」的順序感。\n- **borrow**：「借用」，用在金鑰這類東西也很自然；也可以說 *use the CI deploy key*，語氣更中性。\n- **how do I use it to connect?**：*use A to do B* 是「用 A 來做 B」，簡潔又道地。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "1804ab3af2e8",
+      "date": "20261130",
+      "front": "\"Sure, go ahead and send both of them, and let's keep the definition as it is.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> **\"Sure, go ahead and send both of them, and let's keep the definition as it is.\"**\n\n- **go ahead and…** 用來表示「同意對方去做」，很口語自然。\n- 「維持這樣」常說 **keep it as it is** 或 **leave it as is**。\n- 簡短的版本也可以說：**\"Yes, send both. The definition stays.\"**",
       "tags": [
         "note"
       ]
