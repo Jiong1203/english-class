@@ -1,6 +1,375 @@
 {
   "entries": [
     {
+      "id": "f996d407b4b0",
+      "date": "20261130",
+      "front": "\"...and tell me what to do next.\"",
+      "body": "你的參數：*「並告訴我下一步要做甚麼」*\n\n英文可以這樣說：\n\n> \"...and tell me what to do next.\"\n\n- **what to do next**：「下一步要做什麼」最自然的說法，用「疑問詞 + to 不定詞」，比 *what I should do next* 更簡潔。\n- 想要對方列出步驟，可以說 *...and walk me through the next steps.*：*walk someone through* 是「一步一步帶著做」，很常用。\n- 小提醒：「甚麼」和「什麼」都是正確的繁體寫法，台灣較常用「什麼」。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "f45192821cbb",
+      "date": "20261130",
+      "front": "\"Please read _auto/prompt.md and follow its instructions to the letter. The commit data is in _auto/commits.txt.\"",
+      "body": "你這句「Read _auto/prompt.md in the current directory and follow it exactly. Commit data is in _auto/commits.txt.」文法正確、表達清楚 👍。祈使句開頭（Read…, follow…）很適合下指令；「follow it exactly」也點出要嚴格照做。\n\n另一種說法可以參考：\n> \"Please read _auto/prompt.md and follow its instructions to the letter. The commit data is in _auto/commits.txt.\"\n\n- **to the letter**：「一字不差地、嚴格地」，比 *exactly* 更強調照字面執行。\n- **The commit data**：加上 *the*，表示指的是特定那份資料，讀起來更自然。",
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "efc5dee125fe",
+      "date": "20261130",
+      "front": "\"I deliberately left it running to see if the tunnel test would finish, but it ended up with a 504 Gateway Time-out.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"I deliberately left it running to see if the tunnel test would finish, but it ended up with a 504 Gateway Time-out.\"\n\n- **deliberately**：「故意」，表示有意這麼做。也可以說 *on purpose*，比較口語。\n- **left it running**：「放著讓它跑」，*leave something running* 是常見說法。\n- **ended up with ...**：「最後落得、結果是…」，表示最終的結果，常帶有出乎意料的語氣。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "ee93b7753d67",
+      "date": "20261130",
+      "front": "\"Yes please.\"",
+      "body": "你的句子：*\"Yes please.\"*\n\n這是很自然的英文回答，常用在別人主動提議幫忙時，意思是「好，麻煩你了」。\n\n這次可以換個說法，增加變化：\n- *Please go ahead.*：「請繼續進行吧。」\n- *Let's do it.*：「就這麼做吧。」比較口語，帶一點積極的語氣。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "e6275fda2e7e",
+      "date": "20261130",
+      "front": "\"That's weird. I didn't see you operating the browser on my computer. Were you controlling a different computer?\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"That's weird. I didn't see you operating the browser on my computer. Were you controlling a different computer?\"\n\n- **That's weird.**：「怪了」最口語的說法，跟 *That's strange.* 意思一樣，但更隨性。\n- **operating the browser**：「操作瀏覽器」，也可以說 *using the browser*。\n- **a different computer**：「別台電腦」。注意中文的「到」是錯字，原本應該是「操控**到**別台」或「操控**了**別台」，英文直接說 *controlling a different computer* 就好。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "e59d854995a4",
+      "date": "20261130",
+      "front": "你的指令：*「啟動」*",
+      "body": "你的指令：*「啟動」*\n\n英文可以這樣說：\n\n> \"Go ahead and start it.\"\n\n- **Go ahead and ...**：「請直接去做…」，同意對方提議時的常用說法，帶有「你可以動手了」的語氣。\n- 也可以只說 *Start it.* 或 *Spin it up.*：*spin up* 是工程師常用的口語，意思是「把伺服器或服務啟動起來」。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "de03a571b94c",
+      "date": "20261130",
+      "front": "\"Hold on — I just noticed the Jenkins job for the test server has been stuck for a long time.\"",
+      "body": "你這句「等等，剛剛發現測試機 Jenkins 有問題，卡住卡很久」，英文可以這樣說：\n\n> \"Hold on — I just noticed the Jenkins job for the test server has been stuck for a long time.\"\n\n- **Hold on**：「等等」，打斷對話時最自然的說法，也可以說 *Wait a sec*。\n- **has been stuck**：用現在完成進行的概念，表示「從之前一直卡到現在」。*stuck* 是「卡住」，例如 *The build is stuck at the deploy stage.*\n- **I just noticed**：「我剛發現」，*notice* 指「注意到」，比 *find* 更強調是意外看到的。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "dbf41d5c050f",
+      "date": "20261130",
+      "front": "\"Now I'm getting `password authentication failed for user \"",
+      "body": "你這次直接貼了錯誤訊息。如果要用英文回報這個狀況，可以這樣說：\n\n> \"Now I'm getting `password authentication failed for user \"worklog\"`, even though I copied the password from `.env`.\"\n\n- **Now I'm getting ...**：回報新出現的錯誤時很常用，*getting an error* 比 *have an error* 更口語。\n- **even though ...**：「即使…還是」，用來點出「照理說應該成功卻失敗」，讓對方立刻知道你已經排除了哪個可能。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "cabff073e575",
+      "date": "20261130",
+      "front": "\"It looks like the tunnel route is also stuck. The spinner just keeps spinning for a long time.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"It looks like the tunnel route is also stuck. The spinner just keeps spinning for a long time.\"\n\n- **stuck**：「卡住」最自然的說法，例如 *The request is stuck.*\n- **the spinner keeps spinning**：「一直轉圈」。英文把載入中的轉圈圖示叫 *spinner* 或 *loading indicator*。\n- 想說得更技術一點，可以說 *The request hangs.*：*hang* 是「掛住、沒有回應」，工程師很常用。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "c72d506f4cf9",
+      "date": "20261130",
+      "front": "\"Can you give me a quick recap of where things stand?\"",
+      "body": "你這句「幫我回憶一下現在做到哪裡」，英文可以這樣說：\n\n> \"Can you remind me where we left off?\"\n\n- **where we left off**：「我們上次停在哪裡」，是回顧進度最道地的說法。\n- 也可以說 *\"Can you give me a quick recap of where things stand?\"*。*recap* 是「重點回顧」，*where things stand* 指「目前的狀況」。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "c2e9511ab622",
+      "date": "20261130",
+      "front": "你這次用中文，以下是自然的英文說法：",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"1. The announcement goes to everyone in E5, including directors and managers, so there's no need to CC anyone.\n> 2. Good call on mail2. Since E1, E2 and E3 haven't moved to the system yet (E5 is piloting it), keeping it on my PC is the best option.\"\n\n- **goes to everyone**：「寄給所有人」，用 *go to* 描述信件的去向，比 *is sent to* 更口語。\n- **Good call**：「判斷得好、這決定很對」，用來肯定對方的建議，非常道地。\n- **piloting**：「先行試用」，*pilot* 當動詞是「試行、試點」的意思。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "c0e3ed35b1ca",
+      "date": "20261130",
+      "front": "\"So will this version affect the GitLab import feature?\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"So will this version affect the GitLab import feature?\"\n\n- **So ...**：句首的 *So* 表示「所以，照你剛才說的」，用來接續前面的討論確認重點，很口語自然。\n- **affect the ... feature**：「影響到…功能」。英文通常不用逐字翻出「到」，直接說 *affect* 就好。\n- 想問得更直接，可以說 *Will this break the GitLab import?*。*break* 是「弄壞」，工程師常用來問「會不會出問題」。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "bfe61d818542",
+      "date": "20261130",
+      "front": "你這次用中文，以下是自然的英文說法：",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"Let's tweak the layout again. 1. Please align these to the left and right respectively. 2. When the screen gets narrower, please make it look better — pay special attention to responsive design.\"\n\n- **tweak**：「微調」，比 *adjust* 更口語，很常用在 UI 小修改上。\n- **respectively**：「分別地」，用來對應前面列出的順序，例如「A 靠左、B 靠右」就是 *align A and B to the left and right respectively*。\n- **RWD**：台灣常說的 RWD 是 *Responsive Web Design*。英文母語者通常直接說 *responsive design*，或說 *make it responsive*。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "b81d783c9ac3",
+      "date": "20261130",
+      "front": "\"It's still giving me the same 504 error.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"It's still giving me the same 504 error.\"\n\n- **still giving me ...**：用 *give* 描述系統「回給我」某個結果，很口語，例如 *It keeps giving me an error.*\n- **the same ... error**：「一樣的錯誤」。也可以說 *Still getting a 504.*，更簡短。\n- 回報問題時可以補一句 *even after the new deploy*（「即使部署了新版也一樣」），讓對方知道你已經更新過了。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "9d6676eacd72",
+      "date": "20261130",
+      "front": "\"Delete all the merged branches, but keep feat/v2.\"",
+      "body": "這次你只輸入了指令 `/clean-branches`，沒有英文句子可以看。補一個跟清理分支有關的說法：\n\n> \"Delete all the merged branches, but keep feat/v2.\"\n\n- **merged branches**：「已合併的分支」。\n- **but keep ...**：「但保留…」，用來指定例外，很實用。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "994bd52992bb",
+      "date": "20261130",
+      "front": "\"What do you recommend?\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"What do you recommend?\"\n\n- 這是請對方給建議最常見的說法，簡短又禮貌。\n- 也可以說 *What would you suggest?*，用 *would* 語氣更委婉。\n- 想強調「你覺得怎麼做最好」，可以說 *What's the best way to handle this?*",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "8eca44bb3e1a",
+      "date": "20261130",
+      "front": "你這次用中文，以下是自然的英文說法：",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"Looks like all the emails have been filled in, since I don't see the 'N users haven't set an email' notice. How do I set up a DBeaver connection to the production DB? I can't find the connection details.\"\n\n- **Looks like ...**：口語的「看起來…」，句首省略 *It*，非常自然。\n- **connection details**：「連線資訊」，比 *connection information* 更常用。\n- **set up a connection to ...**：「設定連到…的連線」，*set up* 是設定、建立的意思。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "8a0664b2f427",
+      "date": "20261130",
+      "front": "\"The response was {\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"The response was {\"ok\":true,...}, but the email never arrived in my inbox.\"\n\n- **never arrived**：「一直沒收到」。用 *never* 比 *didn't arrive* 更強調「等了也沒來」。\n- **in my inbox**：「在我的收件匣」，*inbox* 是收件匣的標準說法；垃圾郵件匣則是 *junk folder* 或 *spam folder*。\n- 回報這類問題，可以加一句 *I also checked my junk folder.*（我也看過垃圾郵件匣了），省掉對方再問一次。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "7e35dd2a2e7b",
+      "date": "20261130",
+      "front": "\"The key still won't load — it says `Permission denied` and falls back to asking for a password.\"",
+      "body": "你這次只貼了終端機輸出，沒有寫文字。如果要用英文描述這個狀況，可以這樣說：\n\n> \"The key still won't load — it says `Permission denied` and falls back to asking for a password.\"\n\n- **won't load**：「載不進來、讀不到」，用 *won't* 表示「怎麼試都不肯」的語氣。\n- **falls back to ...**：「退而改用…」，描述系統在主要方法失敗後改走備用方案，是很常見的技術用語。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "7e28ea359c41",
+      "date": "20261130",
+      "front": "\"Looks good to me.\"",
+      "body": "你的句子：*「沒問題」*\n\n英文可以這樣說：\n\n> \"Looks good to me.\"\n\n- 這是 code review 和確認設計時最常用的說法，常縮寫成 **LGTM**，在 GitLab 或 GitHub 的評論裡很常看到。\n- 也可以說 *All good.* 或 *No issues on my end.*（我這邊沒問題）。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "7c8a840ceaba",
+      "date": "20261130",
+      "front": "你這段話的英文可以這樣說：",
+      "body": "你這段話的英文可以這樣說：\n\n> \"Please double-check this carefully, because the version we just deployed caused the Jenkins server to run out of disk space — this never happened before!\n> Also, why did a single push trigger two builds in Jenkins? Both #84 and #85 point to commit 3c21a49.\"\n\n- **double-check**：「再仔細確認一次」，比 *check* 更強調要再次核實。\n- **this never happened before**：「以前從來沒發生過」，表達強烈的對比。用 *has never happened before* 也可以。\n- **trigger two builds**：「觸發兩次建置」，*trigger* 是 CI/CD 的標準用詞。\n- **point to ~**：「指向～」，描述 build 對應哪個 commit 時很常用。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "76c35471142f",
+      "date": "20261130",
+      "front": "\"Please update the current progress.\"",
+      "body": "你這次用中文寫：「請你更新一下目前完成度」。自然的英文說法：\n\n> **\"Please update the current progress.\"**\n> 或更口語：**\"Can you update the project's completion status?\"**\n\n用法補充：\n- **progress** 指「進度」，著重已經做到哪裡，是最常用的說法。\n- **completion status** 指「完成狀態」，比較正式，適合專案報告。\n- 中文的「一下」是讓語氣變委婉。英文沒有對應的字，通常用 **\"Can you…?\"** 或 **\"Could you…?\"** 來表達同樣的客氣。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "6f21852b99d8",
+      "date": "20261130",
+      "front": "\"Jenkins isn't hosted on the test server.\"",
+      "body": "你這句「Jenkins 和測試機（10.201.86.55）不同台」，英文可以這樣說：\n\n> \"Jenkins and the test server (10.201.86.55) are on different machines.\"\n\n- **on different machines**：「在不同台主機上」，描述服務部署位置時用 *on*，例如 *The database runs on a separate machine.*\n- 也可以說 *\"Jenkins isn't hosted on the test server.\"*，*hosted on* 指「架設在～上」。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "5e0037c75ea3",
+      "date": "20261130",
+      "front": "\"Looks like the server ran out of disk space. Could it be caused by something we changed?\"",
+      "body": "你這句「發現主機空間爆了，是我們改了甚麼沒改好造成的嗎？」，英文可以這樣說：\n\n> \"Looks like the server ran out of disk space. Could it be caused by something we changed?\"\n\n- **ran out of disk space**：「磁碟空間用完了」，*run out of* 是「耗盡」的標準說法。中文的「爆了」也可以口語地說 *the disk is full*。\n- **Could it be caused by ~?**：「會不會是～造成的？」，用 *could* 帶有推測的語氣，比 *Is it caused by* 委婉。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "58052f8dda65",
+      "date": "20261130",
+      "front": "\"Let's move on to the production deployment process.\"",
+      "body": "你這句「開始討論正式機流程」，英文可以這樣說：\n\n> \"Let's move on to the production deployment process.\"\n\n- **move on to ~**：「接著進行～」，表示前一個主題告一段落，換到下一個。\n- **production**：「正式環境」，工程師常簡稱 *prod*，例如 *deploy to prod*。測試機則常說 *staging* 或 *test environment*。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "56f180e4defe",
+      "date": "20261130",
+      "front": "\"After changing the sender, I received the email.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"After changing the sender, I received the email.\"\n\n更口語的說法：\n- *Changing the sender did the trick — the email came through.*\n  - **did the trick**：「奏效了、解決了問題」，很道地的口語。\n  - **came through**：「信件成功寄達」，比 *arrived* 更強調「終於通了」。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "513e857e4ba9",
+      "date": "20261130",
+      "front": "\"I took a look at the email headers. Can you figure out anything from them? Here they are:\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"I took a look at the email headers. Can you figure out anything from them? Here they are:\"\n\n- **email headers**：郵件裡 `Received:`、`From:` 這類技術資訊的正式名稱叫 *headers*，比 *email content* 更精確。\n- **figure out**：「看出、弄清楚」，例如 *Can you figure out what's wrong?*\n- **Here they are:**：附上多筆資料時用複數的 *they*；如果只有一個東西，就說 *Here it is.*",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "4ef6f7e61b9a",
+      "date": "20261130",
+      "front": "\"Here's a screenshot, and this is the response:\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"Here's a screenshot, and this is the response:\"\n\n- **Here's a screenshot**：附上截圖時最常用的開頭。\n- **this is the response**：附上 API 回應時的自然說法，也可以說 *Here's the response payload.*，*payload* 是工程師常用的詞，指請求或回應的資料本體。\n- 一次附上截圖和原始資料，可以說 *I've attached a screenshot along with the raw response.*，對方能同時看畫面和細節，回報問題很清楚。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "4eadbf038278",
+      "date": "20261130",
+      "front": "\"I've pasted it in. Go ahead with /commit-push-merge.\"",
+      "body": "你這句「貼好了，可以 /commit-push-merge」，英文可以這樣說：\n\n> \"I've pasted it in. Go ahead with /commit-push-merge.\"\n\n- **pasted it in**：加上 *in* 表示「貼進（某個欄位或設定）裡」，比單說 *pasted it* 更完整。\n- **Go ahead with ~**：「就去做～吧」，用來授權對方執行下一步，簡潔又自然。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "4699326778d3",
+      "date": "20261130",
+      "front": "\"The end-to-end test — signup → reporting the last 5 digits → admin confirmation — has been completed.\"",
+      "body": "你這次用中文寫，以下是自然的英文說法：\n\n> 1. **\"The end-to-end test — signup → reporting the last 5 digits → admin confirmation — has been completed.\"**\n> 2. **\"In section 8 of docs/PLAN.md, please check off every item that's done.\"**\n\n用法說明：\n- **end-to-end test**：「從頭到尾跑一次完整流程」的測試，開發上很常用。\n- **check off**：「勾掉清單上的項目」，是最道地的說法。也可以說 **tick off**（英式用法較多）。\n- 「可以勾的都勾一勾」裡的「勾一勾」只是讓語氣輕鬆一點。英文用 **\"every item that's done\"** 或 **\"whatever applies\"** 就能表達同樣的意思。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "44a9b248d408",
+      "date": "20261130",
+      "front": "\"Merged into main and pushed to both remotes.\"",
+      "body": "這次你只輸入了指令 `/commit-push-merge`，沒有英文句子可以看。補一個跟這次流程有關的說法：\n\n> \"Merged into main and pushed to both remotes.\"\n\n- **merged into main**：「併回 main」，*merge into* 是合併分支的標準說法。\n- **both remotes**：「兩個遠端」，git 裡把遠端儲存庫叫 *remote*，複數是 *remotes*。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "44691c3fa708",
+      "date": "20261130",
+      "front": "\"Please help me polish the UI/UX first. I'll list the issues I've found below; please double-check the rest in detail.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"Please help me polish the UI/UX first. I'll list the issues I've found below; please double-check the rest in detail.\"\n\n- **polish the UI/UX**：「處理、打磨介面與體驗」。*polish* 原意是「擦亮」，用在設計上表示「細部修飾」，比 *fix* 更貼切。\n- **issues I've found**：用現在完成式 *I've found*，表示「目前為止我發現的」。\n- **double-check the rest**：「其他部分再幫我確認一次」，*double-check* 就是「再仔細檢查」。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "42bfaab52fa7",
+      "date": "20261130",
+      "front": "\"Here's a screenshot. I did see 'Container worklog-report-smtp-tunnel Created' and 'Started'. What do you think?\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"Here's a screenshot. I did see 'Container worklog-report-smtp-tunnel Created' and 'Started'. What do you think?\"\n\n- **I did see ...**：在動詞前加 *did*，是強調「我**確實**有看到」。這個用法很適合拿來反駁或補充對方的推測。\n- **What do you think?**：「你覺得呢？」最常用的說法。想問得更具體，可以說 *What's your take on this?*，*take* 在這裡是「看法」。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "40dd0a39f2a1",
+      "date": "20261130",
+      "front": "\"Go ahead and delete them.\"",
+      "body": "你的句子：*「可刪除」*\n\n英文可以這樣說：\n\n> \"Go ahead and delete them.\"\n\n- **Go ahead and ...**：「直接去做吧」，用來同意對方的提議，自然又簡潔。\n- 也可以說 *Yes, delete them all.*（全部刪掉）或 *Approved.*（核准），後者比較正式。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "40a4f1730223",
+      "date": "20261130",
+      "front": "\"Can you list the analysis of the weekly announcement mail again?\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"Can you list the analysis of the weekly announcement mail again?\"\n\n- **list ... again**：「再列出一次」；也可以說 *Can you go over ... again?*，*go over* 是「再整理、再說明一次」。\n- **announcement mail**：「公告信」，也常說 *notice email*。\n- 想要更精簡的版本時，可以說 *Can you recap the analysis?*，*recap* 是「重點回顧」。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "3699117a3561",
+      "date": "20261130",
+      "front": "\"There's actually another weekly mail task — take a look at `D:\\work\\週報初始` first. Also, have the users' email addresses been filled in on production yet?\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"There's actually another weekly mail task — take a look at `D:\\work\\週報初始` first. Also, have the users' email addresses been filled in on production yet?\"\n\n- **take a look at**：「參考看看、看一下」，比 *refer to* 更口語、更自然。\n- **fill in**：「補上、填寫（空白欄位）」，專指把空著的欄位填好，很貼近「補上 email」的意思。\n- **on production**：工程師口語裡「在正式機上」，也可以說 *in prod*。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "1b9fdce87ed6",
+      "date": "20261130",
+      "front": "\"Let's leave gitlab.com alone for now.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"Let's leave gitlab.com alone for now.\"\n\n- **leave ... alone**：「先別動某樣東西、不去碰它」，是很道地的口語說法。\n- **for now**：「暫時、目前先這樣」，表示之後可能會再處理，對應中文的「先」。\n- 也可以說 *Let's hold off on gitlab.com for now.*，*hold off on* 是「暫緩處理」。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "18af02b7ee54",
+      "date": "20261130",
+      "front": "\"Once I've borrowed the CI deploy key, how do I use it to connect?\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"Once I've borrowed the CI deploy key, how do I use it to connect?\"\n\n- **Once ...**：「一旦…之後」，比 *After* 更強調「做完這步就接著做下一步」的順序感。\n- **borrow**：「借用」，用在金鑰這類東西也很自然；也可以說 *use the CI deploy key*，語氣更中性。\n- **how do I use it to connect?**：*use A to do B* 是「用 A 來做 B」，簡潔又道地。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "167cba51d5bf",
+      "date": "20261130",
+      "front": "\"That's strange. The system at testaidemo.icsc.com.tw/etravel can send emails just fine, so why can't worklog-report on the same host?\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"That's strange. The system at testaidemo.icsc.com.tw/etravel can send emails just fine, so why can't worklog-report on the same host?\"\n\n- **That's strange.**：「這就奇怪了」最自然的說法，也可以說 *That's odd.* 或 *Weird.*，後者比較口語。\n- **just fine**：「好好的、完全沒問題」，加強語氣，強調另一個系統是正常的。\n- **so why can't ...?**：用 *so* 帶出疑問，表達「既然那個可以，那為什麼這個不行」的對比。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "0d8786651c90",
+      "date": "20261130",
+      "front": "\"It works now.\"",
+      "body": "你這次用中文，以下是自然的英文說法：\n\n> \"It works now.\" / \"Got it working.\"\n\n- **It works now.**：最簡單直接的回報方式，*now* 帶出「先前不行、現在可以了」的對比。\n- **Got it working.**：省略了主詞 *I*，是工程師之間很常見的口語，帶點「搞定了」的語氣。\n- 也可以說 *All good now!*，更輕鬆隨意。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "06788c30ef48",
+      "date": "20261130",
+      "front": "\"Yes please.\"",
+      "body": "你的句子：*\"Yes please.\"*\n\n這是很道地的回應，簡短又有禮貌，意思是「好的，麻煩你了」，母語人士很常這樣說。\n\n想說得更完整，可以換成：\n- *Yes, please go ahead.*：「好，請進行吧。」\n- *Sounds good, go for it.*：比較口語，「聽起來不錯，就這麼做吧」。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
       "id": "fe6c972d21e5",
       "date": "20261127",
       "front": "\"Read _auto/prompt.md in the current directory and follow it exactly. Commit data is in _auto/commits.txt.\"",
