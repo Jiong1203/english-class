@@ -1,6 +1,448 @@
 {
   "entries": [
     {
+      "id": "fc4f854f4b36",
+      "date": "20261204",
+      "front": "你的原句是中文，自然的英文說法：",
+      "body": "你的原句是中文，自然的英文說法：\n\n> \"Oh, it turns out my browser was logged into a different account.\"\n\n- **「我發現原來是……」**：用 `It turns out (that)...` 最道地，表示「結果原來是這樣」，帶有恍然大悟的語氣。直譯成 `I found that originally...` 會很不自然。\n- **「登入到另一個帳號」**：說 `logged into a different account` 或 `signed in with another account`。`log into` 後面接帳號或系統，`sign in with` 後面接用哪個帳號登入。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "fbaf959fbd06",
+      "date": "20261204",
+      "front": "\"It's live now. Could you give it a quick test on your end?\"",
+      "body": "你這次直接輸入 `/commit-push-merge` 指令，沒有寫英文句子。補一個相關的實用說法：上線後想請同事幫忙測試，可以說：\n\n> \"It's live now. Could you give it a quick test on your end?\"\n\n- **`It's live`**：表示「已上線」，工程師之間很常用，比 `It has been deployed` 更口語。\n- **`on your end`**：「在你那邊」，用來指對方的環境或裝置，例如 `Does it work on your end?`（你那邊正常嗎？）。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "f71ffdd6a5f6",
+      "date": "20261204",
+      "front": "\"You explained the process really clearly — now I get it. So in short, this is what people call CI/CD, right?\"",
+      "body": "你這句的自然英文說法：\n\n> **\"You explained the process really clearly — now I get it. So in short, this is what people call CI/CD, right?\"**\n\n- **\"now I get it\"**：口語的「我懂了」，比 \"I understand\" 更輕鬆自然。\n- **\"in short\"**：對應「簡單說」，也可以說 **\"basically\"** 或 **\"in a nutshell\"**（比較生動的說法）。\n- **\"what people call...\"**：對應「所謂的」，非常好用的句型，例如 \"This is what people call technical debt.\"\n- 句尾加 **\", right?\"** 是在確認自己理解得對不對，跟中文的「…吧？」語氣完全一致。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "ef72771952df",
+      "date": "20261204",
+      "front": "\"I probably installed that on a whim a long time ago. Go ahead and remove it.\"",
+      "body": "你這次用中文，自然的英文說法：\n\n> **\"I probably installed that on a whim a long time ago. Go ahead and remove it.\"**\n\n- **on a whim**：「一時興起、隨便」，很貼近「亂裝的」的語氣。也可以說 **\"I installed it randomly\"**，但 `on a whim` 比較道地。\n- **Go ahead and ...**：「那就……吧」，語氣輕鬆，表示同意對方去做。\n- **remove / uninstall**：刪除軟體用 `uninstall` 或 `remove` 比 `delete` 自然，`delete` 通常是指刪除檔案。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "ee143f029888",
+      "date": "20261204",
+      "front": "\"Please commit, push, and merge the changes.\"",
+      "body": "你這次直接輸入 `/commit-push-merge` 指令，沒有寫英文句子。如果想用一句話請別人做同一件事，可以說：\n\n> \"Please commit, push, and merge the changes.\"\n\n- 英文列舉三個以上的動作時，最後一項前面習慣加 `and`，`and` 前面的逗號（Oxford comma）可加可不加。\n- 更口語的說法是 `Ship it!`，意思是「送出去、上線吧」，工程師之間很常用。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "ed02e2400b4e",
+      "date": "20261204",
+      "front": "\"Can you check whether Codex is installed on my computer?\"",
+      "body": "你這次用中文提問，對應的自然英文說法：\n\n> **\"Can you check whether Codex is installed on my computer?\"**\n\n- **check whether ...**：「檢查是否……」。用 `whether` 比 `if` 稍微正式，寫成 `check if Codex is installed` 也完全可以，口語上很常見。\n- **installed on my computer**：電腦上「安裝了」某軟體，介系詞用 **on**，不要寫成 ~~in my computer~~。\n- 另一種更口語的說法：**\"Do I have Codex installed?\"**，這裡 `have + 受詞 + 過去分詞` 表示「某物處於……的狀態」。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "eccc664e0a05",
+      "date": "20261204",
+      "front": "\"I just want to use it on my home PC too.\"",
+      "body": "你這句的自然英文說法：\n\n> \"No, I just want to take the app from my work computer to my home computer.\"\n\n- **work computer**：「公司電腦」最自然的說法，比 company computer 更口語。\n- **take ... home** 是「帶回家」，也可以更簡潔地說：**\"I just want to use it on my home PC too.\"**\n- **just** 有「只是、單純」的意思，可以澄清對方誤會的範圍，用得很好。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "e630d34a0266",
+      "date": "20261204",
+      "front": "你的原句是中文，自然的英文說法：",
+      "body": "你的原句是中文，自然的英文說法：\n\n> \"Are you using Chrome on another computer? Open it up so I can check.\"\n\n- **「別台電腦的 Chrome」**：用 `Chrome on another computer`，介系詞用 `on`，不要寫成 `another computer's Chrome`，那樣比較生硬。\n- **「識別一下」**：口語用 `check` 或 `take a look` 最自然。`identify` 偏正式，多用在「辨認出是哪一個」，例如 `identify which browser it is`。\n- **「開出來」**：`open it up` 或 `bring it up`，加了 `up` 有「叫出來給我看」的語感。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "e323208a947a",
+      "date": "20261204",
+      "front": "\"Who am I logged in as on gh?\"",
+      "body": "你這句的自然英文說法：\n\n> \"Which account is gh logged in as right now?\"\n\n- **logged in as + 帳號**：表示「以某個身分登入」，是固定用法，例如 logged in as Jiong1203。\n- 「甚麼帳號」用 **which account** 比 what account 好，因為是在幾個帳號裡選一個。\n- 更簡短的口語說法：**\"Who am I logged in as on gh?\"**",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "e1273e48e360",
+      "date": "20261204",
+      "front": "\"Does the AI rewrite field 1 or field 2?\"",
+      "body": "你這次用中文寫，以下是自然的英文說法：\n\n> \"Which one will the AI rewrite — 1 or 2?\"\n\n- 「會是 1 還是 2」用 **Which one … — A or B?** 這個句型最自然，破折號後面直接列出選項。\n- 也可以說 **\"Does the AI rewrite field 1 or field 2?\"**，用一般現在式描述功能的固定行為，比 *will* 更像在問規格。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "d82681165173",
+      "date": "20261204",
+      "front": "\"Can an IIS site capture the user's Windows login credentials?\"",
+      "body": "你這次用中文提問，以下是自然的英文說法：\n\n> **\"Can an IIS site capture the user's Windows login credentials?\"**\n\n或更口語一點：\n\n> **\"Is there a way for IIS to get the username and password people use to log into their computers?\"**\n\n用字說明：\n- **帳密** → 英文通常說 **credentials**（統稱帳號＋密碼），或直接講 **username and password**。說 \"account and password\" 文法沒錯，但比較不道地。\n- **虛擬主機** → 要注意，英文的 **virtual host** 通常指「一台伺服器上依網域名稱區分的多個網站」（Apache 常用這個詞）。在 IIS 的情境，講 **IIS site**（網站）或 **virtual directory**（虛擬目錄）會更精確，對方也更容易聽懂。\n- **電腦登入的** → **Windows login** / **the credentials used to sign in to Windows**。\"sign in\" 是微軟官方現在偏好的說法，\"log in\" 也很常見。",
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "cd0e0239b22a",
+      "date": "20261204",
+      "front": "\"Does pushing to main trigger an automatic deploy now?\"",
+      "body": "你這次用中文發問，對應的自然英文說法：\n\n> **\"Does pushing to main trigger an automatic deploy now?\"**\n\n- **trigger**：工程情境很常用，意思是「觸發」，比 \"will it auto deploy\" 更精準、更道地。\n- 也可以說：**\"Is auto-deploy on push to main set up now?\"**，重點放在「這個機制設好了沒」。\n- **deploy** 可以當動詞（\"it deploys automatically\"），也可以當名詞（\"an automatic deploy\"）。口語裡兩種都很常見，正式一點的名詞是 **deployment**。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "cbc9bda02d8c",
+      "date": "20261204",
+      "front": "\"That's the one. Carry on.\"",
+      "body": "你這句寫得很好。「是這個帳號沒錯，請繼續」自然的英文說法：\n\n> \"Yes, that's the right account. Please go ahead.\"\n\n- **that's the right account**：「就是這個帳號沒錯」，用 right 表示「正確的那個」。\n- **go ahead** 比 continue 更口語，常用來請對方照計畫做下去。\n- 更簡短的說法：**\"That's the one. Carry on.\"**，carry on 也是「繼續」，語氣輕鬆。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "c5fe8d27538e",
+      "date": "20261204",
+      "front": "\"Ship it — commit, push, and merge.\"",
+      "body": "你這次只輸入了指令 `/commit-push-merge`，沒有寫英文句子。補充一個實用說法：\n> \"Ship it — commit, push, and merge.\"\n\n- **ship it** 是工程師很常用的口語，意思是「上線吧、送出去吧」，用來表示改動已經可以正式交付。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "c0114e3d52ae",
+      "date": "20261204",
+      "front": "\"Maybe a three-option toggle would be clearer?\"",
+      "body": "你這次用中文寫，以下是自然的英文說法：\n\n> \"I'd suggest making it a three-way choice — that's clearer.\"\n\n- 「我建議」用 **I'd suggest + V-ing**。*suggest* 後面接動名詞，不接不定詞，所以說 *suggest making*，不說 *suggest to make*。\n- 「三選一」可以說 **a three-way choice**，或更口語的 **pick one of three**。\n- 如果想更委婉，可以用 **\"Maybe a three-option toggle would be clearer?\"**，用問句提出建議，語氣比較柔和。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "bdfd1adfc0f6",
+      "date": "20261204",
+      "front": "\"I want to switch to a different GitHub account.\"",
+      "body": "這次你沒有輸入文字，只執行了指令。補一句很實用的說法，換帳號時可以用：\n\n> \"I want to switch to a different GitHub account.\"\n\n- **switch to**：「切換到」，切換帳號、分支、模式都可以用，例如 switch to another branch。\n- **a different account** 是「另一個帳號」，比 another account 更強調「跟現在這個不一樣」。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "bbbe6b81206c",
+      "date": "20261204",
+      "front": "\"Go ahead and commit, push, and merge these changes.\"",
+      "body": "你這次只輸入了指令 `/commit-push-merge`，沒有英文句子可以批改。補一個交辦「送出改動」時常用的說法：\n\n> \"Go ahead and commit, push, and merge these changes.\"\n\n| 用法 | 說明 |\n|---|---|\n| *ship it* | 工程師口語，意思是「送上線／推出去吧」，很適合請人把改動送出去的時候說 |\n| *merge it back into main* | 說明「併回主幹」時，用 *merge … back into* 會比單說 *merge* 更清楚 |",
+      "tags": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "bb4ac2cd2d02",
+      "date": "20261204",
+      "front": "\"Could you say that again in Chinese?\"",
+      "body": "您這次寫的是 \"Say Chinese.\"，意思大致能懂，但不太自然。\n\n| 原句 | 建議說法 | 說明 |\n|---|---|---|\n| Say Chinese. | **Please reply in Chinese.** / **Can you say that in Chinese?** | 「用某種語言」英文要加介系詞 **in**，例如 in Chinese、in English。只說 \"Say Chinese\" 聽起來像「說出『中文』這兩個字」。 |\n\n**補充：**\n- 想請對方把剛才的內容改用中文再講一次，可以說 **\"Could you say that again in Chinese?\"**\n- 想請對方之後都用中文回覆，可以說 **\"Please answer in Chinese from now on.\"**",
+      "tags": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "b3f6914ebafd",
+      "date": "20261204",
+      "front": "你的原句是中文，自然的英文說法：",
+      "body": "你的原句是中文，自然的英文說法：\n\n> \"Please file the images you generated somewhere suitable under `D:\\my\\sideProject`.\"\n\n- **「歸檔」**：用 `file`（動詞）或 `archive` 都可以。`file` 比較日常，像把文件收進資料夾；`archive` 偏「長期保存、不常動」。\n- **「看哪裡適合存放」**：`somewhere suitable` 或 `wherever makes sense` 很自然，等於交給對方判斷位置。不要直譯成 `see where is suitable to store`，這句文法也不對，`where` 後面的子句要寫成 `where it's suitable`。",
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "aeb1fb07c73b",
+      "date": "20261204",
+      "front": "\"Yes, please add it.\"",
+      "body": "「加上去」是很口語的指示，英文常這樣說：\n\n> \"Go ahead and add it.\"\n\n- **Go ahead and ...**：表示「同意，就照你說的做吧」，回覆對方提案時很自然。\n- 也可以說 **\"Yes, please add it.\"** 或更簡短的 **\"Do it.\"**，後者比較隨性，適合熟一點的對話。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "ae12c7fbb468",
+      "date": "20261204",
+      "front": "\"commit, push, and merge\"",
+      "body": "您這次只輸入了指令 `/commit-push-merge`，沒有英文句子，所以補一個同樣意思的自然說法：\n\n| 情境 | English |\n|---|---|\n| 請幫我提交、推送並合併 | Please commit, push, and merge these changes. |\n\n**用法說明：**\n- 一口氣交代多個動作時，用逗號串起來，最後一個前面加 **and**。例如 \"commit, push, and merge\"，and 前面那個逗號（牛津逗號）可加可不加。\n- 加上 **these changes** 會比只說動詞更完整，對方一聽就知道要處理的是哪些改動。",
+      "tags": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "add18052572e",
+      "date": "20261204",
+      "front": "\"It seems the production server can't be accessed from outside right now. Could you check it?\"",
+      "body": "你這次用中文提問，對應的自然英文說法：\n\n> \"It seems the production server can't be accessed from outside right now. Could you check it?\"\n\n- 「正式機」在英文工作情境通常說 **production server** 或 **prod**。\n- 「外網無法訪問」常用 **not accessible from outside / from the internet**，也可以說 **unreachable externally**。\n- 「好像」用 **It seems...** 或 **Looks like...** 開頭，語氣比較委婉，在還沒確定原因時很適合用。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "acba89aad3e9",
+      "date": "20261204",
+      "front": "\"Let me be more specific.\"",
+      "body": "你這次用中文提問，自然的英文說法是：\n\n> **\"Let me be more specific. Say I'm building a website hosted on IIS, and I want it to sign users in automatically with their current Windows credentials so they don't have to enter a username and password. Is that doable?\"**\n\n說明：\n- **我問的具體一點好了** → **\"Let me be more specific.\"** 這是英文很常用的開場，比 \"I will ask more specifically\" 自然很多。\n- **假設** → 口語用 **\"Say...\"** 或 **\"Suppose...\"**，例如 \"Say I'm building...\"。比 \"Assume that...\" 輕鬆，適合聊天或開會時使用。\n- **請問可行？** → **\"Is that doable?\"** / **\"Is that feasible?\"** \"doable\" 比較口語，\"feasible\" 比較正式，適合寫在文件或 email 裡。\n- 這種功能的專有名詞叫 **SSO (Single Sign-On)**，或 **Integrated Windows Authentication (IWA)**。和 IT 部門溝通時直接講這兩個詞，對方馬上就懂。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "a526c6330e34",
+      "date": "20261204",
+      "front": "\"\n\n- **hold off on ~**：「先暫緩 ~」，對應你說的「先不要」，比 \"",
+      "body": "你這次用中文列出決定，對應的英文可以這樣說：\n\n> \"Next, the moderate items: do #3. For #4, re-ask at every startup or before the first call of the day, but hold off on auto-clearing after idle time until we've confirmed the staff shift hours. Skip #5. Let's pull #6 out and discuss it separately. Do #7 and #8. For #9, is the quarterly version check automatic or manual?\"\n\n- **hold off on ~**：「先暫緩 ~」，對應你說的「先不要」，比 \"don't do\" 委婉、專業。\n- **pull ~ out and discuss it separately**：「抽出來另外討論」，開會時很常用。\n- **automatic or manual?**：「自動還是人工？」，問做法時最直接的說法。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "93558d317c51",
+      "date": "20261204",
+      "front": "\"So does it still go through my local wrangler?\"",
+      "body": "你這句的自然英文說法：\n\n> **\"So does it still go through my local wrangler?\"**\n\n- **go through**：在這裡是「經過、透過」的意思，用在描述流程的步驟很自然。\n- 也可以說：**\"So is it still using the wrangler on my machine?\"**。英文常用 **on my machine** 表示「本機」，比 \"local\" 更口語。\n- 開頭的「所以…？」直接用 **\"So...\"** 就很道地，是在確認自己理解得對不對的語氣。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "92e5316cd125",
+      "date": "20261204",
+      "front": "\"Everything on the list is fixed and merged; the dev server is just being left running on purpose.\"",
+      "body": "這次沒有你寫的新句子可以批改，補一個回報「工作已完成」時好用的說法：\n\n> \"Everything on the list is fixed and merged; the dev server is just being left running on purpose.\"\n\n| 用法 | 說明 |\n|---|---|\n| *left running on purpose* | 表示「刻意讓它繼續開著」，強調不是忘了關或卡住 |\n| *fixed and merged* | 兩個過去分詞並列，一次交代「修好」和「已合併」兩個狀態 |",
+      "tags": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "902c0e84b953",
+      "date": "20261204",
+      "front": "\"Go ahead and fix everything on that list.\"",
+      "body": "你這次用中文下指令：「請將列出的項目全部修復完畢」，自然的英文說法：\n\n> \"Please fix **all** the items listed.\"\n> 或更口語：**\"Go ahead and fix everything on that list.\"**\n\n| 中文 | 英文 | 說明 |\n|---|---|---|\n| 全部修復完畢 | fix all of them / get them all fixed | 中文的「完畢」強調「做到完」，英文用 *all* 或 *everything* 就足以表達，不需要另外加 *completely* |\n| 列出的項目 | the items listed / everything on that list | *listed* 放在名詞後面（後置修飾）比 *the listed items* 更自然 |\n| （語氣）請…完畢 | Go ahead and… | *Go ahead and + 動詞* 是「你就直接去做吧」的口語說法，很適合交辦任務 |",
+      "tags": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "8af437fe3f33",
+      "date": "20261204",
+      "front": "你寫的「這邊感覺可以更好」，自然的英文說法：",
+      "body": "你寫的「這邊感覺可以更好」，自然的英文說法：\n\n> \"**This part could be better.**\"\n> 或更具體一點：**\"I think this section could use some work.\"**\n\n| 中文 | 英文 | 說明 |\n|---|---|---|\n| 這邊 | this part / this section | 指畫面上某一區塊時，*section* 比 *here* 更明確 |\n| 感覺可以更好 | could be better / could use some work | *could use some work* 是很道地的口語，意思是「還有改進空間」，語氣委婉不刺耳 |\n| （更直接的說法） | This doesn't look right on mobile. | 如果想點出「手機上跑版」，這句最直接 |",
+      "tags": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "8141c7e4fdf1",
+      "date": "20261204",
+      "front": "\"**Is this shorter on purpose because there's no data? What's the reasoning behind the design?**\"",
+      "body": "你問的「這邊是因為沒有資料所以故意變短嗎？設計的原因為何？」，自然的英文說法：\n\n> \"**Is this shorter on purpose because there's no data? What's the reasoning behind the design?**\"\n\n| 中文 | 英文 | 說明 |\n|---|---|---|\n| 故意 | on purpose / intentionally | *on purpose* 較口語，*intentionally* 較正式；兩者都放在句尾 |\n| 設計的原因為何 | What's the reasoning behind this? | *the reasoning behind …* 是問「背後的考量」的道地說法，比 *Why is the design like this?* 更自然 |\n| （確認是不是 bug） | Is this a bug or by design? | 工程溝通很常用：*by design* 就是「刻意設計成這樣」 |",
+      "tags": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "7b4c06505634",
+      "date": "20261204",
+      "front": "\"I sent it to my wife via LINE, but when she tried to open it, this message popped up and the file wouldn't open.\"",
+      "body": "您這次用中文描述問題，以下是比較自然的英文說法：\n\n> \"I sent it to my wife via LINE, but when she tried to open it, this message popped up and the file wouldn't open.\"\n\n說明：\n- **via LINE**：「透過 LINE」。*via* 是很常見的「透過某個管道」，也可以說 *over LINE* 或 *on LINE*。\n- **this message popped up**：「跳出這個訊息」。*pop up* 是描述彈出視窗最自然的說法。\n- **the file wouldn't open**：「檔案就是打不開」。這裡的 *wouldn't* 不是過去式的 *will*，而是表示「（東西）怎麼試都不肯運作」，帶點無奈的語氣。比 *couldn't be opened* 更口語、更自然。\n- 小提醒：您原句寫「他那邊」，指的是老婆，書面中文一般寫「她」；英文則一定要用 *she*。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "6954df3c15fb",
+      "date": "20261204",
+      "front": "你的原句是中文，自然的英文說法：",
+      "body": "你的原句是中文，自然的英文說法：\n\n> \"OK, please go ahead and make major changes based on the suggestions from your earlier analysis.\"\n\n- **「好那你幫忙……」**：口語開頭可以用 `OK, go ahead and...`。`go ahead and` 表示「放手去做吧」，有授權的語氣。\n- **「大幅度調整」**：用 `make major changes` 或 `do a major overhaul`。`overhaul` 指「全面翻修」，用在改版很貼切。不要直譯成 `big adjustment`，聽起來不自然。\n- **「按照……進行」**：用 `based on ...` 或 `following ...` 就好，不需要把「進行」翻成 `proceed`。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "686f4ca3c8de",
+      "date": "20261204",
+      "front": "\"Right, my local wrangler is logged into a different Cloudflare account from the one this project deploys to.\"",
+      "body": "你這句寫成英文會是：\n\n> **\"Right, my local wrangler is logged into a different Cloudflare account from the one this project deploys to.\"**\n\n- **\"Right,\"**：對應句首的「對」，用來確認對方的推測，很自然。也可以說 **\"Yeah, that's it.\"**\n- **\"logged into ... account\"**：描述「登入某個帳號」的固定說法，介系詞用 **into**。\n- **\"different ... from the one ...\"**：「跟…不同的那個」。**the one** 用來代替前面提過的 account，避免重複，是很道地的寫法。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "6764f636e250",
+      "date": "20261204",
+      "front": "你的原句是中文，自然的英文說法：",
+      "body": "| 你的寫法 | 建議寫法 | 說明 |\n|---|---|---|\n| 你**在**試一次 | 你**再**試一次 | 這裡是中文錯字：「再」表示又一次，「在」表示正在。 |\n\n你的原句是中文，自然的英文說法：\n\n> \"Yes, it's this computer. I do have the extension installed in Chrome, so please try again with Chrome.\"\n\n- **「我的 Chrome 也有裝擴充元件啊」**：加上 `do` 寫成 `I do have...`，可以帶出「明明就有」的語氣。\n- **「用 Chrome 再試一次」**：說 `try again with Chrome` 或 `give it another try in Chrome`。工具類用 `with`；在某個環境裡面操作用 `in`，兩個都可以。",
+      "tags": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "643573762628",
+      "date": "20261204",
+      "front": "\"Delete the login credentials.\"",
+      "body": "這次是中文，自然的英文說法：\n\n> 1. **\"Delete the login credentials.\"**\n> 2. **\"Please triple-check that removing the skills won't affect Claude Code. If it will, don't delete them.\"**\n\n- **login credentials**：「登入資訊」最常見的說法，比 `login information` 更精確。\n- **triple-check**：「三重確認」，跟 `double-check`（再確認一次）是同一種構詞方式，母語人士也會這樣用。\n- **won't affect ... / If it will, ...**：前面說 `won't affect`，後面用 `If it will` 承接，省略重複的動詞，是很自然的英文寫法。不要寫成 ~~If it will affect, don't delete~~，因為 `affect` 是及物動詞，後面一定要接受詞。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "5fcc55e28e56",
+      "date": "20261204",
+      "front": "\"Please take a look at the file first.\"",
+      "body": "您這次用中文下指令：「請先看檔案」。自然的英文說法：\n\n- **\"Please take a look at the file first.\"**\n- **\"Could you go through the file first?\"**\n\n說明：\n- **take a look at** 是一般的「看一下」，語氣輕鬆。\n- **go through** 是「從頭到尾看過一遍」，比較接近您的意思：先把檔案看完，再進行下一步。\n- 句尾的 **first** 表示「先做這件事」，暗示後面還有別的任務，跟中文「先看」的「先」對應得很好。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "57e337bbe1e1",
+      "date": "20261204",
+      "front": "\"Please crawl **all pages** — I need to make sure the RWD is really solid, since people might use it on phones or tablets.\"",
+      "body": "你這次用中文下指令，以下是自然的英文說法：\n\n> \"Please crawl **all pages** — I need to make sure the RWD is really solid, since people might use it on phones or tablets.\"\n\n| 中文 | 英文 | 說明 |\n|---|---|---|\n| 全頁面 | all pages / every page | 「full page」通常指「單一頁面的完整長度」（如 full-page screenshot），要表達「所有頁面」用 all pages 才不會誤解 |\n| RWD 做得非常好 | the RWD is really solid / the responsive design holds up well | 口語上常用 *solid* 或 *holds up* 形容「經得起考驗」，比 *very good* 更道地 |\n| 有手機/平板操控的可能 | people might use it on phones or tablets | 英文少用「操控」(control) 描述使用網頁，*use it on* 最自然；強調觸控可說 *touch devices* |",
+      "tags": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "55f53d793b7d",
+      "date": "20261204",
+      "front": "\"No need. I won't be running `pnpm deploy` locally on this machine for this project anyway — it'll all go through CI/CD.\"",
+      "body": "你這句的自然英文說法：\n\n> **\"No need. I won't be running `pnpm deploy` locally on this machine for this project anyway — it'll all go through CI/CD.\"**\n\n- **\"No need.\"**：對應「不用」，簡短又自然，比 \"No, thanks\" 更適合回應「要不要幫你做某件事」。\n- **\"anyway\"**：對應「反正」，放在句尾很道地，表示「不管怎樣都不需要」。\n- **\"won't be running\"**：用未來進行式描述「之後都不會這樣做」的習慣或安排，比 \"won't run\" 更柔和自然。\n- **\"go through CI/CD\"**：沿用前面學過的 **go through**（經過、透過），正好用上了！",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "32e747dba5c4",
+      "date": "20261204",
+      "front": "\"Please check that all the Flex Messages on the LINE side work properly, and review the design from a senior designer's perspective.\"",
+      "body": "你這次用中文下指令，以下是自然的英文說法：\n\n> \"Please check that all the Flex Messages on the LINE side work properly, and review the design from a senior designer's perspective.\"\n\n- **「確認……都正常」**：`check that ... work properly` 最自然；更口語可以說 `make sure ... are working fine`。\n- **「以……的角度」**：用 `from a ... perspective` 或 `through the eyes of a ...`，不要直譯成 `in the angle of`，英文沒有這種說法。\n- **「LINE 端」**：英文通常說 `on the LINE side`，或直接寫 `LINE's Flex Messages`。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "2cccda7c3baa",
+      "date": "20261204",
+      "front": "\"Is it okay to share the installer with others on LINE?\"",
+      "body": "你這句的自然英文說法：\n\n> \"Can I send PhoneEmulator-Setup-1.0.1.exe to other people via LINE?\"\n\n- **via LINE**：「透過 LINE」。via 很適合表示經由某個管道，也可以說 **over LINE** 或 **on LINE**。\n- **給別人用**不用硬翻成 for others to use，說 **send ... to other people** 或 **share ... with others** 就很自然。\n- 另一種說法：**\"Is it okay to share the installer with others on LINE?\"**，用 Is it okay to 問「這樣做可以嗎」，語氣更委婉。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "2874c06cda51",
+      "date": "20261204",
+      "front": "你的指令是：「Read _auto/prompt.md in the current directory and follow it exactly. Commit data is in _auto/commits.txt.」",
+      "body": "你的指令是：「Read _auto/prompt.md in the current directory and follow it exactly. Commit data is in _auto/commits.txt.」\n\n這句英文正確又自然 👍。「follow it exactly」清楚表示要完全照做，不能自己發揮；第二句另外交代資料在哪裡，結構很清楚。\n\n另一種說法：\n- *\"Execute the instructions in _auto/prompt.md as written, using the commit data from _auto/commits.txt.\"*\n  - 「as written」的意思是「照字面、照寫的內容」，和「exactly」意思接近，但語氣比較正式，常出現在技術文件裡。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "1edbd7490571",
+      "date": "20261204",
+      "front": "\"Will the new version work without reinstalling?\"",
+      "body": "你這句的自然英文說法：\n\n> \"So do I need to reinstall it to use the new version?\"\n\n- **So ...** 對應「那…」，用來接續前面的話題，口語很常見。\n- **reinstall** 就是「重新安裝」，一個字就能表達，不用說 install again。\n- 另一種說法：**\"Will the new version work without reinstalling?\"**，從「不重裝行不行」的角度來問。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "1ea83cf4425b",
+      "date": "20261204",
+      "front": "\"for me to check\"",
+      "body": "你這次用中文提問，對應的英文可以這樣說：\n\n> \"For #7, I remember there's a table in the database that records calls, so why do we still need a local event log? For #9, let's go with A. For #6, please list the issues so I can take a look.\"\n\n- **I remember there's ~**：「我記得有 ~」，用來帶出不太確定的印象，語氣自然。\n- **so why do we still need ~?**：「那為什麼還需要 ~？」，still 強調「既然已經有了，為什麼還要」，正好對應你的疑問。\n- **so I can take a look**：「讓我看一下」，比 \"for me to check\" 口語自然。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "1bdbcdff775b",
+      "date": "20261204",
+      "front": "\"Yes, please.\"",
+      "body": "你回了「要」，英文最自然的簡短回答：\n\n> \"Yes, please.\"\n\n- 對方問 \"Do you want me to...?\" 的時候，**\"Yes, please.\"** 是最常見、也最有禮貌的回法。\n- 想更隨性一點可以說 **\"Sure, go for it.\"**，意思是「好啊，就這麼做吧」。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "16cf4cb4da30",
+      "date": "20261204",
+      "front": "\"The fix is merged into main and pushed to both remotes.\"",
+      "body": "這次只輸入了指令 `/commit-push-merge`，沒有英文句子可以批改。補一個合併完成後回報時好用的說法：\n\n> \"The fix is merged into main and pushed to both remotes.\"\n\n| 用法 | 說明 |\n|---|---|\n| *merged into main* | 說「併進主幹」時用介系詞 *into*，表示合併的方向 |\n| *pushed to both remotes* | *remote* 在 git 裡指遠端倉庫；有兩個推送位址時，用 *both remotes* 一次講清楚 |",
+      "tags": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "14d151331348",
+      "date": "20261204",
+      "front": "\"provide an updated list of ~\"",
+      "body": "你這次用中文設定目標，對應的英文可以這樣說：\n\n> \"Please finish all the minor items based on your professional judgment. When you're done, run /commit-push-merge and list the moderate and critical issues again.\"\n\n- **based on your professional judgment**：「依照你的專業判斷」，請人自行決定細節時很常用，對應你句子裡的「依照你的專業建議」。\n- **When you're done, ~**：「完成後請 ~」，比 \"After completing\" 口語自然。\n- **list ~ again**：「重新列出」。正式一點可以說 **\"provide an updated list of ~\"**，強調列出的是更新過的清單。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "14be40078789",
+      "date": "20261204",
+      "front": "\"All the listed items are fixed — the dev server is just still running in the background.\"",
+      "body": "這次沒有你寫的新句子可以批改，補一個收尾時好用的說法：\n\n> \"All the listed items are fixed — the dev server is just still running in the background.\"\n\n| 用法 | 說明 |\n|---|---|\n| *still running in the background* | 表示「只是還開著，不是卡住」，跟 *stuck*（卡住）語意剛好相反 |\n| *All the listed items are fixed* | 用被動語態 *are fixed* 描述完成狀態，重點放在結果而不是誰做的 |",
+      "tags": [
+        "grammar",
+        "comparison"
+      ]
+    },
+    {
+      "id": "0d9d30c9d963",
+      "date": "20261204",
+      "front": "\"Thanks for the walkthrough! Also, I noticed the local env file hasn't been created yet — could you help with that?\"",
+      "body": "你這兩句的自然英文說法：\n\n> **\"Thanks for the walkthrough! Also, I noticed the local env file hasn't been created yet — could you help with that?\"**\n\n- **walkthrough**：「一步一步的講解」，用來回應我剛剛那種流程說明很貼切。也可以說 **\"Thanks for the explanation!\"**。\n- **\"I noticed...\"**：對應「我發現」，是很自然的開頭，比 \"I found\" 更適合描述「注意到某個狀況」。\n- **\"hasn't been created yet\"**：用現在完成式的被動語態，表達「到現在還沒建立」，比 \"is not created\" 更道地。\n- **\"could you help with that?\"**：禮貌地請別人幫忙，比 \"please help\" 更自然。",
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "0b2f287e614d",
+      "date": "20261204",
+      "front": "\"If I have multiple phones open and I navigate to a different page on one of them, is there a button that syncs all the other phones to that page?\"",
+      "body": "你這次用中文發問，自然的英文說法是：\n\n> \"If I have multiple phones open and I navigate to a different page on one of them, is there a button that syncs all the other phones to that page?\"\n\n- **navigate to a different page**：「切換到別的頁面」在網頁情境最常說 navigate to，比 switch to 道地。\n- **sync ... to that page**：sync A to B 是「讓 A 跟 B 一致」，很適合描述「同步畫面」。\n- 小提醒：原句的「甚麼甚麼」多打了一次，英文對應的是 \"is there any button...\" 或 \"what button...\"，只要說一次就好。",
+      "tags": [
+        "note"
+      ]
+    },
+    {
+      "id": "04f2f85925f3",
+      "date": "20261204",
+      "front": "這次訊息是中文，以下是自然的英文說法：",
+      "body": "這次訊息是中文，以下是自然的英文說法：\n\n| 中文 | English |\n|---|---|\n| 金鑰存放方式請幫我準備一份桌面版安裝須知，其他依照你建議開發 | Please write an installation guide for the desktop app that covers how to store the key, and build everything else as you suggested. |\n\n**用法說明：**\n- 「安裝須知」可以說 **installation guide** 或 **installation notes**。guide 比較完整、有步驟；notes 比較像注意事項。\n- 「依照你建議」用 **as you suggested** 或 **following your recommendations** 都很自然。\n- 「開發」在這裡不必硬翻成 develop，用 **build** 或 **implement** 更口語。",
+      "tags": [
+        "comparison"
+      ]
+    },
+    {
       "id": "fd73c1120912",
       "date": "20261203",
       "front": "\"First, can you check whether the dark-mode changes also carried over to light mode?\"",
