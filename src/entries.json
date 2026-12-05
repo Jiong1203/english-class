@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "id": "d3cffb3f1296",
+      "date": "20261206",
+      "front": "你寫的是：「已執行 python -m http.server 8765 請你確認」。自然的英文說法：",
+      "body": "你寫的是：「已執行 python -m http.server 8765 請你確認」。自然的英文說法：\n\n> \"I've started the server with `python -m http.server 8765`. Could you check it?\"\n\n- 「執行」一個伺服器，英文常說 **start** 或 **run**（*I've started the server*）。*execute* 比較常用在指令或程式碼上。\n- **\"Could you check it?\"** 比 *Please confirm* 更口語自然。*confirm* 通常是「確認某件事屬實」，例如 *Can you confirm it's working?*",
+      "tags": [
+        "note"
+      ]
+    },
+    {
       "id": "fc4f854f4b36",
       "date": "20261204",
       "front": "你的原句是中文，自然的英文說法：",
