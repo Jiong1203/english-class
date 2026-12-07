@@ -190,6 +190,15 @@
       ]
     },
     {
+      "id": "0d684aef7acc",
+      "date": "20261207",
+      "front": "\"Initialize a repo and push it to GitHub.\"",
+      "body": "你這次用中文下指令，自然的英文說法是：\n\n> \"Please push this to GitHub at https://github.com/Jiong1203/sense-ton.git.\"\n\n補充：\n- 「上 git」是口語說法，英文通常要分開講：**commit**（提交到本機）、**push**（推到遠端）。\n- 想表達「從頭建 repo 再上傳」，可以說：*\"Initialize a repo and push it to GitHub.\"*",
+      "tags": [
+        "note"
+      ]
+    },
+    {
       "id": "0a2bc70e74bf",
       "date": "20261207",
       "front": "\"part of\"",
