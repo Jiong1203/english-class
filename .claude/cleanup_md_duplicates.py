@@ -99,7 +99,7 @@ def main(dry_run: bool = False) -> None:
 
     for path in sorted(SRC.glob("English_*.md")):
         original = path.read_text(encoding="utf-8")
-        fallback = path.stem.replace("English_", "")
+        fallback = path.stem.replace("English_", "").split(".")[0]
         date_header, entries = parse_file(original, fallback)
         unique = dedup(entries)
 

@@ -2,3 +2,8 @@
 .claude/save_state.json
 .claude/__pycache__/
 .claude/auto_push.log
+.claude/machine_id
+
+# Derived data: rebuilt by the Stop hook locally and by the Pages workflow on deploy.
+src/index.json
+src/entries.json

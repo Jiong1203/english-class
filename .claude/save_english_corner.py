@@ -8,10 +8,16 @@ Hook fires after every assistant turn, so this script only persists the
 *latest* English Corner block on each invocation, keyed by the assistant
 message's UUID — preventing the previous behavior of re-appending every
 prior corner on each fire.
+
+Each machine appends to its own English_YYYYMMDD.<machine>.md, with the
+machine label read from .claude/machine_id (gitignored, auto-created). Two
+machines therefore never touch the same file, so syncing through git never
+conflicts. index.json / entries.json are derived and gitignored.
 """
 
 import json
 import re
+import secrets
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -19,6 +25,26 @@ from pathlib import Path
 
 OUTPUT_DIR = Path(__file__).resolve().parent.parent / "src"
 STATE_FILE = Path(__file__).resolve().parent / "save_state.json"
+MACHINE_FILE = Path(__file__).resolve().parent / "machine_id"
+MACHINE_RE = re.compile(r"^[a-z0-9-]{1,32}$")
+
+
+def machine_id() -> str:
+    """Short per-machine label used in daily filenames.
+
+    Rename it by editing .claude/machine_id (lowercase letters, digits, '-').
+    A random label is generated on first run so no hostname or account name
+    ever ends up in the public repo.
+    """
+    try:
+        label = MACHINE_FILE.read_text(encoding="utf-8").strip().lower()
+        if MACHINE_RE.match(label):
+            return label
+    except OSError:
+        pass
+    label = f"pc-{secrets.token_hex(2)}"
+    MACHINE_FILE.write_text(label + "\n", encoding="utf-8")
+    return label
 
 
 def find_transcript(session_id: str) -> Path | None:
@@ -94,7 +120,7 @@ def save_corners(corners: list[str], session_id: str) -> None:
 
     now = datetime.now()
     date_str = now.strftime("%Y%m%d")
-    output_file = OUTPUT_DIR / f"English_{date_str}.md"
+    output_file = OUTPUT_DIR / f"English_{date_str}.{machine_id()}.md"
 
     is_new = not output_file.exists()
     timestamp = now.strftime("%H:%M:%S")
@@ -109,12 +135,11 @@ def save_corners(corners: list[str], session_id: str) -> None:
         f.write("\n\n---\n\n".join(corners))
         f.write("\n")
 
-    update_index()
     rebuild_entries()
 
 
 def rebuild_entries() -> None:
-    """Regenerate src/entries.json so the flashcard UI sees new cards.
+    """Regenerate src/index.json and src/entries.json for local preview.
 
     Imported lazily and stdout-silenced so a parser bug or stray print
     never blocks/contaminates the Stop hook.
@@ -128,16 +153,6 @@ def rebuild_entries() -> None:
             build_entries.main()
     except Exception:
         pass
-
-
-def update_index() -> None:
-    dates = sorted(
-        [f.stem.replace("English_", "") for f in OUTPUT_DIR.glob("English_*.md")],
-        reverse=True,
-    )
-    index_file = OUTPUT_DIR / "index.json"
-    with open(index_file, "w", encoding="utf-8") as f:
-        json.dump({"dates": dates}, f, ensure_ascii=False, indent=2)
 
 
 def main():

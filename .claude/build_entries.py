@@ -1,6 +1,15 @@
 #!/usr/bin/env python3
 """
-Batch-parse src/English_*.md into src/entries.json for the flashcard mode.
+Batch-parse src/English_*.md into src/entries.json (flashcard mode) and
+src/index.json (date -> files list for the archive view).
+
+Daily files come in two shapes:
+  English_YYYYMMDD.md            legacy, written before per-machine files
+  English_YYYYMMDD.<machine>.md  one file per machine per day, so two
+                                 machines never write the same file and
+                                 git never sees a conflict
+Both JSON outputs are derived data: they are gitignored and rebuilt by the
+Stop hook locally and by the GitHub Pages workflow on deploy.
 
 One **English Corner:** block == one flashcard. Body is hashed for dedup
 (same block written on multiple days collapses to a single entry, keyed by
@@ -17,6 +26,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
 OUT = SRC / "entries.json"
+INDEX_OUT = SRC / "index.json"
+
+FILE_RE = re.compile(r"^English_(\d{8})(?:\.([a-z0-9-]+))?\.md$")
 
 CORNER_MARKER = "**English Corner:**"
 
@@ -106,11 +118,34 @@ def infer_tags(body: str) -> list[str]:
     return tags
 
 
+def daily_files() -> list[tuple[str, Path]]:
+    """Return [(date, path)] for every daily file, legacy file first per date."""
+    found = []
+    for path in SRC.glob("English_*.md"):
+        m = FILE_RE.match(path.name)
+        if m:
+            found.append((m.group(1), m.group(2) is not None, path.name, path))
+    found.sort()
+    return [(date, path) for date, _, _, path in found]
+
+
+def build_index(files: list[tuple[str, Path]]) -> None:
+    by_date: dict[str, list[str]] = {}
+    for date, path in files:
+        by_date.setdefault(date, []).append(path.name)
+    dates = sorted(by_date, reverse=True)
+    INDEX_OUT.write_text(
+        json.dumps({"dates": dates, "files": by_date}, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+
 def main() -> None:
     entries: dict[str, dict] = {}
+    files = daily_files()
+    build_index(files)
 
-    for path in sorted(SRC.glob("English_*.md")):
-        date = path.stem.replace("English_", "")
+    for date, path in files:
         text = path.read_text(encoding="utf-8")
         for d, body in split_blocks(text, date):
             digest = hashlib.sha1(body.encode("utf-8")).hexdigest()[:12]

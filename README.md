@@ -10,7 +10,7 @@
 
 ## 如何運作
 
-每次與 Claude Code 的對話結束時，全域 Stop hook 會自動觸發 Python 腳本，從 session transcript 中擷取所有 `**English Corner:**` 區塊，並依日期儲存至 `src/English_YYYYMMDD.md`，同時更新 `src/index.json`。
+每次與 Claude Code 的對話結束時，全域 Stop hook 會自動觸發 Python 腳本，從 session transcript 中擷取所有 `**English Corner:**` 區塊，並依日期與電腦儲存至 `src/English_YYYYMMDD.<machine>.md`，同時在本機重建 `src/index.json` 與 `src/entries.json`。
 
 ```
 使用者與 Claude 對話結束
@@ -21,9 +21,17 @@
          ▼
   .claude/save_english_corner.py
          │
-         ├─► src/English_YYYYMMDD.md   (新增或 append)
-         └─► src/index.json            (日期清單更新)
+         ├─► src/English_YYYYMMDD.<machine>.md  (每台電腦各自一個檔案，append)
+         └─► src/index.json、src/entries.json   (衍生資料，不進版控)
 ```
+
+### 多台電腦同步
+
+每台電腦第一次執行 hook 時，會自動產生 `.claude/machine_id`（例如 `pc-8f02`，不進版控，可自行改成 `home`、`office` 等小寫英數字與 `-`）。每台電腦只寫入自己的檔案，因此兩台電腦透過 git 同步時不會發生衝突。
+
+`index.json` 與 `entries.json` 由 `.claude/build_entries.py` 從 `.md` 重新產生：本機由 hook 產生供預覽使用，線上則由 GitHub Actions 在部署時產生。
+
+舊格式的 `English_YYYYMMDD.md`（沒有電腦名稱）仍可正常讀取，同一天的多個檔案會在網頁上合併顯示。
 
 English Corner 的資料來源是 `~/.claude/CLAUDE.md` 中的 Claude 行為規則，Claude 在每次回應結尾依照這份規則自動產生內容。
 
@@ -131,7 +139,7 @@ OUTPUT_DIR = Path("D:/my/sideProject/english-class/src")
 ```
 D:\my\sideProject\english-class\src\
 ├── index.json
-└── English_YYYYMMDD.md
+└── English_YYYYMMDD.<machine>.md
 ```
 
 若檔案出現，代表設定正確。
@@ -142,10 +150,10 @@ D:\my\sideProject\english-class\src\
 
 1. 將此 repo 推上 GitHub
 2. 前往 **Settings → Pages**
-3. Source 選擇 `main` branch，根目錄 `/`
-4. 儲存後等待部署，網址為 `https://<username>.github.io/english-class/`
+3. Source 選擇 **GitHub Actions**（由 `.github/workflows/pages.yml` 產生 JSON 並部署）
+4. 網址為 `https://<username>.github.io/english-class/`
 
-> 每次新增當天記錄後，commit 並 push，GitHub Pages 即自動更新。
+> 每次 push 到 `main`，workflow 會自動重建並部署。
 
 ---
 
@@ -171,10 +179,14 @@ npx serve .
 english-class/
 ├── index.html                        # 靜態網站主頁
 ├── src/
-│   ├── index.json                    # 日期清單（自動維護）
-│   └── English_YYYYMMDD.md           # 每日 English Corner 記錄
+│   ├── index.json                    # 日期 → 檔案清單（衍生，不進版控）
+│   ├── entries.json                  # 單字卡資料（衍生，不進版控）
+│   └── English_YYYYMMDD.<machine>.md # 每日、每台電腦的 English Corner 記錄
+├── .github/workflows/pages.yml       # 部署時產生 JSON 並發布 GitHub Pages
 ├── .claude/
 │   ├── save_english_corner.py        # Stop hook 腳本
+│   ├── build_entries.py              # 產生 index.json / entries.json
+│   ├── machine_id                    # 本機電腦名稱（不進版控）
 │   └── settings.local.json          # 專案本地設定
 └── README.md
 ```

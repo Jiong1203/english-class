@@ -992,9 +992,18 @@
         </div>`;
 
       try {
-        const res = await fetch(`src/English_${dateStr}.md`);
-        if (!res.ok) throw new Error('Not found');
-        const text = await res.text();
+        // One file per machine per day (plus a legacy English_YYYYMMDD.md).
+        // Concatenate them, keeping only the first file's "# English Corner" title.
+        const names = dateFiles[dateStr] || [`English_${dateStr}.md`];
+        const texts = await Promise.all(names.map(async name => {
+          const res = await fetch(`src/${name}`);
+          return res.ok ? res.text() : null;
+        }));
+        const found = texts.filter(t => t !== null);
+        if (found.length === 0) throw new Error('Not found');
+        const text = found
+          .map((t, i) => i === 0 ? t.trim() : t.replace(/^# English Corner[^\n]*\n+/, '').trim())
+          .join('\n\n---\n\n');
 
         const { y, m, d } = (() => {
           const y = dateStr.slice(0,4), m = dateStr.slice(4,6), d = dateStr.slice(6,8);
@@ -1033,6 +1042,7 @@
     const DAY_MS = 86400000;
 
     let allEntries = [];
+    let dateFiles = {};
     let reviewQueue = [];
     let currentEntry = null;
     let cardRevealed = false;
@@ -1360,7 +1370,8 @@
           fetch('src/entries.json'),
         ]);
         if (!datesRes.ok) throw new Error();
-        const { dates } = await datesRes.json();
+        const { dates, files } = await datesRes.json();
+        dateFiles = files || {};
         if (entriesRes.ok) {
           const data = await entriesRes.json();
           allEntries = data.entries || [];

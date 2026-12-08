@@ -1,0 +1,49 @@
+name: Deploy to GitHub Pages
+
+# index.json / entries.json are derived from src/English_*.md and are not
+# committed (so two machines never conflict on them). Build them here instead.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build index.json and entries.json
+        run: python .claude/build_entries.py
+
+      - name: Assemble site
+        run: |
+          mkdir -p _site/src
+          cp index.html _site/
+          cp src/*.md src/index.json src/entries.json _site/src/
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
