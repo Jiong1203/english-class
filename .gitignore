@@ -1,5 +1,8 @@
 .claude/save_english_corner.py
 .claude/save_state.json
+.claude/save_state.json.tmp
+.claude/save_state.lock
+.claude/hook_error.log
 .claude/__pycache__/
 .claude/auto_push.log
 .claude/machine_id
